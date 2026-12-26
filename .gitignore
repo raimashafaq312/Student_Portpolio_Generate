@@ -1,0 +1,30 @@
+Virtual Environment
+
+venv/
+.venv/
+
+Python Cache
+
+pycache/
+*.pyc
+
+Environment Variables
+
+.env
+
+Streamlit Secrets
+
+.streamlit/secrets.toml
+
+Generated Data
+
+data/messages.csv
+
+VS Code
+
+.vscode/
+
+System Files
+
+.DS_Store
+Thumbs.db
