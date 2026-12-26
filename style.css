@@ -1,0 +1,53 @@
+/* Main Application */
+
+.stApp {
+background-color: #f7f8fc;
+}
+
+/* Main Heading */
+
+h1 {
+color: #243b55;
+font-weight: 700;
+}
+
+/* Subheadings */
+
+h2, h3 {
+color: #34495e;
+}
+
+/* Sidebar */
+
+section[data-testid=“stSidebar”] {
+background-color: #eaf0f8;
+}
+
+/* Buttons */
+
+.stButton > button {
+background-color: #34495e;
+color: white;
+border-radius: 8px;
+border: none;
+padding: 8px 18px;
+}
+
+/* Input Fields */
+
+.stTextInput input,
+.stTextArea textarea {
+border-radius: 8px;
+}
+
+/* Information Boxes */
+
+.stAlert {
+border-radius: 10px;
+}
+
+/* Footer */
+
+footer {
+visibility: hidden;
+}
